@@ -1,0 +1,106 @@
+# Project Overview
+If you are a big book reader, there is bound to be a time when you can't remember what books you have. This can be extremely frustrating when you go to buy a book online and can't remember if you already own it (or when you buy a book and realize you already owned that book). This program solves that problem by giving you a convenient book manager that you can use to digitally keep track of your collection (no more having to dig through your physical collection to find the series and book). It will even give you some basic statistics like how many series and books you own.
+
+
+# Features
+This program can...
+- Create a JSON file filled with your library
+- Add & Delete entries from the JSON file
+- Generate basic statistics on your library
+- print those statistics in a formatted fashion to a text file
+- print your entire collection in a formatted fashion to a text file
+- print chosen series, books, or volumes and prints them in a formatted fashion
+
+
+# Installation & Requirements
+To run this program you need **Python 3.13+**
+[find Python here](https://www.python.org/)
+You will also need **VS Code**
+[find VSCode here](https://code.visualstudio.com/)
+If you do not have 7zip
+[install it here](https://7-zip.org/)
+
+Once you have installed both Python and VSCode, install the folder and unzip it wherever you want it to be. Open VSCode and click the folder icon (it will be the first icon on the left-side banner). Click it and choose the option *open folder*. Once you have opened the folder, open the file called main.py and click the *play button* (run python file button) in the upper right hand corner in the main.py file.
+
+
+# How to Use
+Using the program is pretty simple because it should guide you through everything. When you start the program you will be prompted for the options you want and you can select options by following what the program tells you to do. When you start you should see something like this...
+
+*====== Book Manager ======*
+
+*What operation would you like to do?*
+*1: Add an Entry*
+*2: Delete an Entry*
+*3: Generate a Report*
+
+*Answer must be the numbers 1-3...*
+
+If you type in the number 1. You will get...
+
+*If you do not know an answer type NA*
+*What is the series name for your book? Type in the name of the book if it is not a series...*
+
+you then type in the name of the series for the book you want to add and follow the instructions until you get a message like...
+*Wrote data to file*
+
+
+# Sample Data
+There is sample data included in this folder called book_database.json. the file data looks something like this...
+{
+    "warriors|the|prophesies|begin": {
+        "vol 1": {
+            "name": "into|the|wild",
+            "author": "erin|hunter",
+            "genre": [
+                "young|adult|fiction"
+            ]
+        }
+    }
+
+It is recommeded to delete the book_database.json file since the program will create a new one upon opening and so you can have a clean slate to add your own books.
+
+
+# Technical Approach
+I created this manager by utilizing JSON data and a couple key functions.
+
+## JSON Data:
+Used to easily load and write complex nested structures. Data is loaded from the JSON file in the folder, changed into a Python Dictionary, edited in the program, and re-written to the JSON file.
+
+## add_entry:
+This program mainly adds dictionary entries by prompting & validating user input. The add_entry function prompts the user for book information, cleans and standardizes the information using the .split() and .join() methods, and finally uses .update to add the inputs to the book_database dictionary
+
+## generate_basic_report:
+This function creates a variable called message and uses the += operator to add lines to the message variable like...
+*message += f"Series in your library: {len(dictionary)}\n"*.
+It finally prints this message to a text file called library_report which is then rewritten over for each new report.
+
+
+# Known Limitations
+This program assumes that users are manually checking their spelling and does not correct misspelled words. If a user types in The Apothecary Diares instead of the correct series name The Apothecary Diar*ies* it will not correct the user and treat the misspelling like a new series title.
+This program also assumes that people will not be inputting multiple authors, which is something that will need to be changed in the future.
+
+
+# Future Enhancements
+This project will have many future enhancements.
+- better optimization of existing code (Refine dictionary to make searching through it easier)
+- more basic statistics like your top three favourite authors and genres
+- integration with an outside API to check how many books you are missing in a series
+- charts using matplotlib
+- auto-correcter which will suggest input corrections if there is another dictionary entry like the entry the user suggested
+- a mobile app so users can access their list in a physical store
+- create a UI for the library system
+
+# Lessons Learned
+I faced many challenges in the process of creating this program like how to match real world requirements to Python Objects and properly handling the splitting and stripping of data but the biggest challenge I faced was coding the create_sorted_dicitonary function. When I was looking up how to sort dictionary entries online, I realized that there was no way to sort dictionary entries in place, they had to be edited with copies and reassignment of those copies to the original. While it took some time, I was able to find a way to create the sorted dictionary values I wanted through experimentation and thinking. I chose to create a separate list containing the numbers in the volume keys, sorting that last, and reassembling the dictionary by creating a separate dictionary, wiping the original, and reassigning the values with the separate copy I created. I kept running into the problem, however, of the original dictionary (outside of the create_sorted_dictionary function) not being altered. Through rubber duck debugging and print debugging I realized that the dictionary inside of the function was being properly changed but the dictionary outside it was not. This insight made me realize that everything online I was reading only about .clear and .update changing the original did not apply in my circumstance because I was using an argument variable to hold the dictionary and not directly editing the dictionary in the if __name__ == "__main__": block. This experience taught me to be more careful about what I read online. I should always take into account my code's circumstance and remember how I am interacting with variables in my code.
+
+
+# References
+I used Googles AI search assistant for remembering basic methods like how to use the .clear() or .strip() method.
+
+I also used the below stack overflow article to learn how to rename dictionary keys
+[stack overflow discussion](https://stackoverflow.com/questions/4406501/change-the-name-of-a-key-in-dictionary)
+
+I also used a past class's resources to code the JSON load and writing process
+[class link here](https://mycourses.csp.edu/d2l/le/lessons/32575/topics/838495)
+
+I also used Barnes & Nobles website for findings books to put into my sample data

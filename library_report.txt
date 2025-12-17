@@ -1,0 +1,4 @@
+==== Basic Report ====
+Series in your library: 2
+Books in your library: 19
+

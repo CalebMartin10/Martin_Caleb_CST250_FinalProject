@@ -1,0 +1,101 @@
+{
+    "warriors|the|prophesies|begin": {
+        "vol 1": {
+            "name": "into|the|wild",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 2": {
+            "name": "fire|and|ice",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 3": {
+            "name": "forest|of|secrets",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 4": {
+            "name": "rising|storm",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 5": {
+            "name": "a|dangerous|path",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 6": {
+            "name": "the|darkest|hour",
+            "author": "erin|hunter",
+            "genre": "young=adult=fiction"
+        },
+        "vol 7": {
+            "name": "fire|and|snow",
+            "author": "erin|hunter",
+            "genre": "young=adult=fantasy|=drama"
+        }
+    },
+    "the|apothecary|diaries": {
+        "vol 1": {
+            "name": "na",
+            "author": "nutsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 2": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 3": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 4": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 5": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 6": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 7": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 8": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 9": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 10": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 11": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        },
+        "vol 12": {
+            "name": "na",
+            "author": "natsu|hyuuga",
+            "genre": "drama|=mystery"
+        }
+    }
+}
